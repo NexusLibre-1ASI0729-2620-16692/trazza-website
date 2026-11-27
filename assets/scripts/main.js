@@ -66,6 +66,14 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     
+    const WEB_APP_URL = 'https://main.d3ay7a8hqjpl0e.amplifyapp.com';
+    const LOCAL_WEB_APP_URL = 'http://localhost:4200';
+    if (['localhost', '127.0.0.1'].includes(window.location.hostname)) {
+        document.querySelectorAll(`a[href^="${WEB_APP_URL}"]`).forEach((link) => {
+            link.href = link.getAttribute('href').replace(WEB_APP_URL, LOCAL_WEB_APP_URL);
+        });
+    }
+
     const role = new URLSearchParams(window.location.search).get('role');
     if (role === 'merchant') {
         document.getElementById('btn-emprendedor')?.click();
