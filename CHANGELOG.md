@@ -10,6 +10,10 @@ All notable changes to the Trazza landing page are documented in this file. The 
 - Issue and pull request templates.
 - Documentation for the architecture, internationalization, design tokens and accessibility.
 
+### Changed
+
+- Languages are `en-US` (default) and `es-419`; `en` and `es` are still accepted in `?lang=` and in the saved choice.
+
 ## [1.0.0]
 
 ### Added
