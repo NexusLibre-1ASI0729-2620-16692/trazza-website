@@ -69,8 +69,8 @@ cd Trazza-landingPage
 You can force a language without touching the switch:
 
 ```
-/index.html?lang=es
-/registro.html?role=carrier&lang=es
+/index.html?lang=es-419
+/registro.html?role=carrier&lang=es-419
 ```
 
 Precedence order in `i18n.js`:
@@ -88,6 +88,7 @@ The site ships with a **zero-dependency i18n engine** in `assets/scripts/i18n.js
 ### How it works
 
 - On first load, the script **captures the original English text** from the DOM and caches it in memory.
+- The languages are `en-US` (default) and `es-419`; the older `en` and `es` codes in links or saved choices still work.
 - When the user switches language, only the `es` dictionary is applied on top.
 - Switching back to `en` restores the cached originals — no need to duplicate English strings in JS.
 - The active language is persisted in `localStorage` under the key `trazza-lang`.
