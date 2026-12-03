@@ -155,7 +155,13 @@
         'video.eyebrow': 'SOBRE EL PRODUCTO',
         'video.title': 'Mira Trazza en acción',
         'video.play': 'Reproducir el video sobre el producto',
-        'video.caption': 'Video sobre el producto · 2:30',
+        'video.caption': 'Video sobre el producto',
+
+        'team.eyebrow': 'SOBRE EL EQUIPO',
+        'team.title': 'El equipo detrás de Trazza',
+        'team.sub': 'Somos NexusLibre. En este video contamos cómo trabajamos, qué aprendimos y el testimonio de cada integrante.',
+        'team.play': 'Reproducir el video sobre el equipo',
+        'team.caption': 'Video sobre el equipo',
 
 
         'final.title': 'Llena tu viaje de retorno o envía tu mercadería hoy',
@@ -168,6 +174,7 @@
         'footer.terms': 'Términos y condiciones',
         'footer.privacy': 'Política de privacidad',
         'footer.complaints': 'Libro de reclamaciones',
+        'footer.team': 'Sobre el equipo',
         'footer.contact': 'Contacto',
 
         'terms.metaTitle': 'Términos y condiciones – Trazza',
